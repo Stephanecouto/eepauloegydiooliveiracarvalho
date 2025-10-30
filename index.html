@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>EE Paulo Egydio </title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Simple line icons-->
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.5.5/css/simple-line-icons.min.css" rel="stylesheet" />
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700,300italic,400italic,700italic" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <a class="menu-toggle rounded" href="#"><i class="fas fa-bars"></i></a>
+        <nav id="sidebar-wrapper">
+            <ul class="sidebar-nav">
+                <li class="sidebar-brand"><a href="#page-top">E.E Paulo Egydio </a></li>
+                <li class="sidebar-nav-item"><a href="#page-top">Home</a></li>
+                <li class="sidebar-nav-item"><a href="#about">Sobre</a></li>
+                <li class="sidebar-nav-item"><a href="#services">Calendário Escolar</a></li>
+                <li class="sidebar-nav-item"><a href="#portfolio">Galeria</a></li>
+                <li class="sidebar-nav-item"><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+        <!-- Header-->
+        <header class="masthead d-flex align-items-center">
+            <div class="container px-4 px-lg-5 text-center">
+                <h1 class="mb-1"></h1>
+                <h3 class="mb-5"><em></em></h3>
+            </div>
+        </header>
+        <!-- About-->
+        <section class="content-section bg-light" id="about">
+            <div class="container px-4 px-lg-5 text-center">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-lg-10">
+                        <h2>Escola Estadual Paulo Egydio de Oliveira Carvalho Senador</h2>
+                        <p class="lead mb-5">A Escola Estadual Paulo Egydio de Oliveira Carvalho Senador oferece educação de qualidade, unindo aprendizado, cidadania e desenvolvimento integral. Com professores dedicados e infraestrutura moderna, preparamos nossos alunos para enfrentar os desafios do futuro, estimulando criatividade, ética e participação em projetos acadêmicos, culturais e esportivos. O site da escola tem como objetivo informar a comunidade sobre notícias, eventos e atividades pedagógicas, promovendo comunicação transparente, valorizando o trabalho educacional e aproximando a escola de alunos, familiares e toda a comunidade.
+                            
+                         </p>
+                        <a class="btn btn-dark btn-xl" href="#services">Mais Sobre</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services-->
+<section class="content-section bg-primary text-white text-center" id="services">
+  <div class="container px-4 px-lg-5">
+    <div class="content-section-heading">
+      <h3 class="text-secondary mb-0">Cursos</h3>
+      <h2 class="mb-5">O que o Oferecemos</h2>
+    </div>
+
+    <div class="row gx-4 gx-lg-5">
+      <div class="col-lg-3 col-md-6 mb-5 mb-lg-0">
+        <span class="service-icon rounded-circle mx-auto mb-3"><i class="fa-solid fa-code"></i></span>
+        <h4><strong>Desenvolvimento de Sistemas</strong></h4>
+        <p class="text-faded mb-0">Aprenda As Tendências Do Mercado</p>
+      </div>
+
+      <div class="col-lg-3 col-md-6 mb-5 mb-lg-0">
+        <span class="service-icon rounded-circle mx-auto mb-3"><i class="fa-solid fa-cart-flatbed"></i></span>
+        <h4><strong>Logística</strong></h4>
+        <p class="text-faded mb-0">Organizando e Otimizando Negócios</p>
+      </div>
+
+      <div class="col-lg-3 col-md-6 mb-5 mb-md-0">
+        <span class="service-icon rounded-circle mx-auto mb-3"><i class="fa-solid fa-suitcase-medical"></i></span>
+        <h4><strong>Farmácia</strong></h4>
+        <p class="text-faded mb-0">Sáude Em Primeiro Lugar</p>
+      </div>
+      <div class="col-lg-3 col-md-6 mb-5 mb-lg-0">
+        <span class="service-icon rounded-circle mx-auto mb-3"><i class="fa-solid fa-hotel"></i></span>
+        <h4><strong>Hotelaria</strong></h4>
+        <p class="text-faded mb-0">Gestão de Hospitalidade.</p>
+      </div>
+
+  <!-- BLOCO DO CALENDÁRIO ESCOLAR -->
+      <div class="col-lg-12 mt-5">
+        <h2 class="text-white mb-4">Calendário Escolar</h2>
+        <div id="calendarContainer" style="margin:auto;max-width:800px;background:#fff;color:#333;padding:20px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,0.2);">
+          <div id="calendarHeader" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <button id="prevMonth" class="btn btn-sm btn-primary">&lt;</button>
+            <div id="monthYear" style="font-weight:700;font-size:1.2rem;color:#34495e;"></div>
+            <button id="nextMonth" class="btn btn-sm btn-primary">&gt;</button>
+            <button id="todayBtn" class="btn btn-sm btn-dark">Hoje</button>
+          </div>
+          <div id="daysOfWeek" style="display:grid;grid-template-columns:repeat(7,1fr);margin-bottom:8px;font-weight:600;color:#7f8c8d;">
+            <div>Dom</div><div>Seg</div><div>Ter</div><div>Qua</div><div>Qui</div><div>Sex</div><div>Sáb</div>
+          </div>
+          <div id="datesGrid" style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;"></div>
+
+          <!-- Agenda -->
+          <div id="agenda" style="background:#f8f9fa;margin-top:20px;padding:10px;border-radius:12px;box-shadow:inset 0 0 6px rgba(0,0,0,0.1);max-height:300px;overflow-y:auto;">
+            <h4 style="margin-top:0;">Próximos Eventos</h4>
+            <div id="agendaList"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Eventos -->
+  <div id="addEventModal" style="position:fixed;inset:0;background:rgba(0,0,0,0.5);display:none;justify-content:center;align-items:center;z-index:1000;">
+    <div id="modalContent" style="background:white;border-radius:14px;padding:20px;width:320px;max-width:90%;">
+      <h3 id="modalTitle">Evento</h3>
+      <form id="eventForm">
+        <input type="hidden" id="eventDate" />
+        <input type="hidden" id="eventId" />
+        <label for="eventTitle">Título</label>
+        <input type="text" id="eventTitle" class="form-control" required />
+        <label for="eventDescription" class="mt-2">Descrição</label>
+        <textarea id="eventDescription" class="form-control" rows="3"></textarea>
+        <div class="mt-3 text-end">
+          <button type="submit" class="btn btn-primary btn-sm">Salvar</button>
+          <button type="button" class="btn btn-danger btn-sm" id="deleteBtn">Excluir</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="cancelBtn">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<!-- Script do Calendário -->
+<script>
+(function(){
+  const datesGrid = document.getElementById('datesGrid');
+  const monthYearLabel = document.getElementById('monthYear');
+  const prevBtn = document.getElementById('prevMonth');
+  const nextBtn = document.getElementById('nextMonth');
+  const todayBtn = document.getElementById('todayBtn');
+  const addEventModal = document.getElementById('addEventModal');
+  const modalContent = document.getElementById('modalContent');
+  const eventForm = document.getElementById('eventForm');
+  const eventDateInput = document.getElementById('eventDate');
+  const eventIdInput = document.getElementById('eventId');
+  const eventTitleInput = document.getElementById('eventTitle');
+  const eventDescriptionInput = document.getElementById('eventDescription');
+  const cancelBtn = document.getElementById('cancelBtn');
+  const deleteBtn = document.getElementById('deleteBtn');
+  const agendaList = document.getElementById('agendaList');
+
+  let currentDate = new Date();
+  currentDate.setHours(0,0,0,0);
+  const today = new Date();
+  today.setHours(0,0,0,0);
+
+  const LS_EVENTS_KEY = 'organizational_calendar_events';
+  let events = {};
+
+  function loadEvents(){ try { events = JSON.parse(localStorage.getItem(LS_EVENTS_KEY)) || {}; } catch { events = {}; } }
+  function saveEvents(){ localStorage.setItem(LS_EVENTS_KEY, JSON.stringify(events)); }
+  function formatDateKey(date){ return date.toISOString().slice(0,10); }
+
+  function renderCalendar(){
+    gsap.to(datesGrid.children, { opacity:0, y:20, stagger:0.01, duration:0.2, onComplete: ()=> {
+      datesGrid.innerHTML = '';
+      const year = currentDate.getFullYear();
+      const month = currentDate.getMonth();
+      const monthNames = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+      monthYearLabel.textContent = monthNames[month] + ' ' + year;
+
+      const firstDay = new Date(year, month, 1);
+      const startDate = new Date(year, month, 1 - firstDay.getDay());
+      for(let i=0;i<42;i++){
+        const date = new Date(startDate);
+        date.setDate(startDate.getDate() + i);
+        const dateKey = formatDateKey(date);
+        const cell = document.createElement('div');
+        cell.style.background = '#ecf0f1';
+        cell.style.borderRadius = '10px';
+        cell.style.minHeight = '60px';
+        cell.style.padding = '5px';
+        cell.style.cursor = 'pointer';
+        cell.style.display = 'flex';
+        cell.style.flexDirection = 'column';
+        cell.style.transition = 'background 0.2s';
+        cell.addEventListener('mouseover',()=>cell.style.background='#d6eaf8');
+        cell.addEventListener('mouseout',()=>cell.style.background='#ecf0f1');
+        if(date.getMonth() !== month) cell.style.opacity = '0.4';
+        if(date.getTime() === today.getTime()) cell.style.border = '2px solid #2980b9';
+        const num = document.createElement('div');
+        num.style.fontWeight = '700';
+        num.textContent = date.getDate();
+        cell.appendChild(num);
+        if(events[dateKey]){ events[dateKey].forEach(ev=>{
+          const evEl=document.createElement('div'); evEl.textContent=ev.title;
+          evEl.style.background='#3498db'; evEl.style.color='white'; evEl.style.borderRadius='4px';
+          evEl.style.padding='2px 4px'; evEl.style.marginTop='2px'; evEl.style.fontSize='0.8rem';
+          evEl.addEventListener('click',e=>{ e.stopPropagation(); openModal(dateKey, ev); });
+          cell.appendChild(evEl);
+        });}
+        cell.addEventListener('click',()=> openModal(dateKey));
+        datesGrid.appendChild(cell);
+      }
+      gsap.fromTo(datesGrid.children, {opacity:0,y:-20}, {opacity:1,y:0,stagger:0.01,duration:0.3});
+      renderAgenda();
+    }});
+  }
+
+  function renderAgenda(){
+    agendaList.innerHTML = '';
+    const upcoming = [];
+    const now = new Date().toISOString().slice(0,10);
+    for(const dateKey in events){ if(dateKey >= now){ events[dateKey].forEach(ev=>{ upcoming.push({date:dateKey,...ev}); }); } }
+    upcoming.sort((a,b)=> a.date.localeCompare(b.date));
+    const nextTen = upcoming.slice(0,10);
+    if(nextTen.length===0){ agendaList.innerHTML = "<p>Nenhum evento futuro.</p>"; }
+    else {
+      nextTen.forEach(ev=>{
+        const item=document.createElement('div'); item.style.margin='0.5rem 0';
+        item.style.padding='0.5rem'; item.style.borderLeft='4px solid #2980b9'; item.style.background='#fff';
+        item.style.borderRadius='6px'; item.innerHTML=`<strong>${ev.date}</strong> - ${ev.title}`;
+        agendaList.appendChild(item);
+      });
+    }
+  }
+
+  function openModal(dateKey,event=null){
+    eventDateInput.value = dateKey;
+    if(event){ eventIdInput.value=event.id; eventTitleInput.value=event.title; eventDescriptionInput.value=event.description; deleteBtn.style.display="inline-block"; }
+    else { eventIdInput.value=""; eventTitleInput.value=""; eventDescriptionInput.value=""; deleteBtn.style.display="none"; }
+    addEventModal.style.display='flex';
+    gsap.fromTo(modalContent,{scale:0.8,opacity:0},{scale:1,opacity:1,duration:0.3,ease:"back.out(1.7)"});
+  }
+  function closeModal(){
+    gsap.to(modalContent,{scale:0.8,opacity:0,duration:0.2,onComplete:()=>{addEventModal.style.display='none';}});
+  }
+
+  eventForm.addEventListener('submit',e=>{ e.preventDefault();
+    const dateKey=eventDateInput.value; const id=eventIdInput.value||Date.now().toString();
+    const title=eventTitleInput.value.trim(); const description=eventDescriptionInput.value.trim(); if(!title) return;
+    if(!events[dateKey]) events[dateKey]=[]; const existing=events[dateKey].find(ev=>ev.id===id);
+    if(existing){ existing.title=title; existing.description=description; } else { events[dateKey].push({id,title,description}); }
+    saveEvents(); closeModal(); renderCalendar();
+  });
+  deleteBtn.addEventListener('click',()=>{ const dateKey=eventDateInput.value; const id=eventIdInput.value; events[dateKey]=events[dateKey].filter(ev=>ev.id!==id); saveEvents(); closeModal(); renderCalendar(); });
+  cancelBtn.addEventListener('click',closeModal);
+  addEventModal.addEventListener('click',e=>{ if(e.target===addEventModal) closeModal(); });
+  window.addEventListener('keydown',e=>{ if(e.key==='Escape') closeModal(); });
+  prevBtn.addEventListener('click',()=>{ currentDate.setMonth(currentDate.getMonth()-1); renderCalendar(); });
+  nextBtn.addEventListener('click',()=>{ currentDate.setMonth(currentDate.getMonth()+1); renderCalendar(); });
+  todayBtn.addEventListener('click',()=>{ currentDate=new Date(today); renderCalendar(); });
+
+  loadEvents(); renderCalendar();
+})();
+ 
+</script>
+
+        <!-- Callout-->
+
+        <section id="faq" class="content-section bg-light">
+          <meta name="viewport" content="width=device-width,initial-scale=1" />
+          <style>
+            :root {
+              --bg: #f7f9fc; /* Fundo muito claro, quase branco */
+              --card: #ffffff; /* Cartão branco */
+              --accent: #333232; /* Azul profundo principal */
+              --secondary-accent: #000000; /* Azul secundário para detalhes (ex: ícone) */
+              --text: #2e3c50; /* Texto escuro */
+              --muted-text: #6b7280; /* Texto secundário/suave */
+              --border: #e5e7eb; /* Borda clara */
+              --radius: 12px;
+              font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            }
+        
+            .faq-container {
+              width: 100%;
+              max-width: 1000px;
+              margin: 0 auto;
+              padding: 40px 20px;
+              /* Gradiente mais suave e menos saturado */
+              background-color: var(--bg);
+              color: var(--text);
+            }
+        
+            /* --- Cabeçalho --- */
+            .faq-header {
+              display: flex;
+              gap: 16px;
+              align-items: center;
+              justify-content: center;
+              margin-bottom: 40px;
+              flex-direction: column; /* Colocar texto e logo em colunas no mobile */
+              text-align: center;
+            }
+        
+            @media (min-width: 600px) {
+              .faq-header {
+                flex-direction: row; /* Voltar para linha em telas maiores */
+                text-align: left;
+              }
+            }
+        
+            .faq-logo {
+              width: 64px;
+              height: 64px;
+              border-radius: var(--radius);
+              display: grid;
+              place-items: center;
+              /* Gradiente sutil no accent */
+              background: linear-gradient(135deg, var(--accent), var(--secondary-accent));
+              color: rgb(255, 255, 255);
+              font-weight: 700;
+              font-size: 24px;
+              box-shadow: 0 4px 12px rgba(0, 10, 120, 0.15); /* Sombra mais refinada */
+              flex-shrink: 0;
+            }
+        
+            .faq-header h1 {
+              margin: 0;
+              font-size: 28px;
+              font-weight: 700;
+              color: var(--accent);
+            }
+        
+            .faq-header p {
+              margin: 0;
+              color: var(--muted-text);
+              font-size: 16px;
+            }
+        
+            /* --- Grid e Main Content --- */
+            .faq-grid {
+              display: grid;
+              grid-template-columns: 1fr;
+              gap: 20px;
+            }
+        
+            .faq-main {
+              background: var(--card);
+              border-radius: var(--radius);
+              padding: 30px;
+              box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            }
+        
+            .faq-main h2 {
+              margin-top: 0;
+              font-size: 24px;
+              text-align: center;
+              margin-bottom: 8px;
+            }
+        
+            .faq-main p {
+              text-align: center;
+              color: var(--muted-text);
+              margin-bottom: 30px;
+              font-size: 15px;
+            }
+        
+            /* --- Item FAQ --- */
+            .faq-item {
+              border-radius: 10px;
+              /* Fundo branco e borda clara para um visual mais limpo */
+              background-color: var(--card);
+              border: 1px solid var(--border);
+              margin-bottom: 12px;
+              overflow: hidden; /* Importante para a transição de altura */
+              transition: box-shadow 0.2s ease, border-color 0.2s ease;
+            }
+        
+            .faq-item:hover {
+                border-color: var(--secondary-accent);
+            }
+        
+            .faq-question {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              cursor: pointer;
+              font-weight: 600;
+              padding: 18px 20px; /* Mais padding para melhor toque */
+              font-size: 16px;
+              color: var(--text);
+            }
+        
+            .faq-answer {
+              /* Remove o display:none inicial e usa max-height/padding para transição */
+              color: var(--muted-text);
+              line-height: 1.6;
+              font-size: 15px;
+              padding: 0 20px;
+              max-height: 0;
+              overflow: hidden;
+              transition: max-height 0.4s ease-out, padding 0.4s ease-out;
+            }
+        
+            .faq-item.open .faq-answer {
+              max-height: 300px; /* Suficientemente grande para qualquer resposta */
+              padding: 12px 20px 20px;
+            }
+            
+            .faq-answer br {
+                content: "";
+                display: block;
+                height: 10px; /* Ajusta o espaçamento das quebras de linha */
+            }
+        
+            .chev {
+              transition: transform 0.3s ease;
+              color: var(--secondary-accent); /* Ícone em cor de destaque */
+              min-width: 20px;
+            }
+        
+            .faq-item.open .chev {
+              transform: rotate(180deg);
+            }
+          </style>
+        
+          <div class="faq-container">
+            <div class="faq-header">
+              <div class="faq-logo">PE</div>
+              <div>
+                <h1>Escola Estadual Senador Paulo Egydio</h1>
+                <p>Aprendizado, respeito e cidadania</p>
+              </div>
+            </div>
+        
+            <div class="faq-grid">
+              <div class="faq-main">
+                <h2>Perguntas Frequentes</h2>
+                <p>Encontre respostas rápidas sobre matrícula, horários, transporte e mais.</p>
+        
+                <div class="faq-item" id="f1">
+                  <div class="faq-question">
+                    <span>📘 Como faço para matricular meu filho(a)?</span>
+                    <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                      <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="faq-answer">
+                    Para matrícula, traga <strong>certidão de nascimento,</strong> <strong>comprovante de endereço,</strong> <strong>carteira de vacinação</strong> e <strong>2 fotos 3x4.</strong> As matrículas podem ser feitas na secretaria, das 8h às 16h, ou via formulário online disponível no site da escola. Para mais informações você pode nos contatar pelo número da secretária <strong>(11 2631-0204),</strong> ou pelo WhatsApp <strong>(11 99385-4582).</strong>
+                  </div>
+                </div>
+        
+                <div class="faq-item" id="f2">
+                  <div class="faq-question">
+                    <span>⏰ Quais são os horários das aulas?</span>
+                    <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                      <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="faq-answer">
+                    <strong>Ensino Fundamental</strong> (tarde): <strong>13h00 - 18h20.</strong><br>
+                    <strong>Ensino Médio</strong> (Manhã) <strong>7h00 - 12h20.</strong><br>
+                    A escola também oferece cursos gratuitos de diversos idiomas.
+                  </div>
+                </div>
+        
+                <div class="faq-item" id="f3">
+                  <div class="faq-question">
+                    <span>🚌 A escola oferece transporte escolar?</span>
+                    <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                      <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="faq-answer">
+                    Sim — há linhas de transporte que cobrem diferentes bairros. O serviço é <strong>terceirizado e opcional;</strong> as rotas e tarifas são atualizadas no início de cada semestre. Consulte a <strong>secretaria</strong> para verificar disponibilidade na sua região.
+                  </div>
+                </div>
+        
+                <div class="faq-item" id="f4">
+                  <div class="faq-question">
+                    <span>✏️ Quais materiais são exigidos?</span>
+                    <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                      <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="faq-answer">
+                    A <strong>lista de materiais</strong> varia por série. Itens básicos incluem cadernos, lápis, borracha, régua e materiais para artes nas séries iniciais. A lista completa é disponibilizada no site e na secretaria.
+                  </div>
+                </div>
+        
+                <div class="faq-item" id="f5">
+                  <div class="faq-question">
+                    <span>👕 A escola tem uniforme?</span>
+                    <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                      <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="faq-answer">
+                    Sim. Mas o uso <strong>não é obrigatório.</strong> A compra pode ser feita em fornecedores credenciados pela escola, garantindo o padrão de qualidade e design.
+                  </div>
+                </div>
+        
+                <div class="faq-item" id="f6">
+                  <div class="faq-question">
+                    <span>🍽️ Como funciona o programa de merenda?</span>
+                    <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                      <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="faq-answer">
+                    O cardápio é supervisionado por <strong>nutricionistas</strong> e segue o programa estadual de alimentação escolar. As refeições são <strong>balanceadas e gratuitas</strong> para todos os alunos, com opções para restrições alimentares específicas, mediante aviso prévio.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        
+          <script>
+            // Seleciona todos os itens FAQ e adiciona o event listener a cada um
+            document.querySelectorAll('.faq-item').forEach(item => {
+              const question = item.querySelector('.faq-question');
+              question.addEventListener('click', () => {
+                // Fecha todos os outros itens abertos
+                document.querySelectorAll('.faq-item.open').forEach(openItem => {
+                  if (openItem !== item) {
+                    openItem.classList.remove('open');
+                  }
+                });
+                // Abre ou fecha o item clicado
+                item.classList.toggle('open');
+              });
+            });
+          </script>
+        </section>
+
+        <h1 class="section-title">O que estão falando do nosso curso?</h1>
+
+        <section class="cards-container">
+            
+            <div class="card">
+                <div class="reviewer-info">
+                    <img src="img/aluno1.jfif" alt="Foto de Matua" class="user-photo">
+                    <span class="reviewer-name">Lucas Cabral</span>
+                </div>
+                
+                <div class="rating">
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                </div>
+                
+                <p class="review-text">
+                  Cara, esse curso é o melhor, na moral. O projeto do maluco tá dando certo e ele conseguiu um trampo irado. Se você é viciado em PC, tem que fazer!
+                </p>
+            </div>
+    
+            <div class="card">
+                <div class="reviewer-info">
+                    <img src="img/aluno2.jpg" alt="Foto de Budah" class="user-photo">
+                    <span class="reviewer-name">Leticia Veigh </span>
+                </div>
+                <div class="rating">
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                </div>
+                <p class="review-text">
+                  Adorei a parte de montar o projeto por fora! O curso de Hortelaria combina com isso, sabe? Deve ensinar umas paradas de eventos e viagens. É pra quem gosta de gente e quer fazer as coisas acontecerem, tipo um trabalho livre.
+                </p>
+            </div>
+    
+            <div class="card">
+                <div class="reviewer-info">
+                    <img src="img/aluno3.jpg" alt="foto aluno" class="user-photo">
+                    <span class="reviewer-name">Ana Clara</span>
+                </div>
+                <div class="rating">
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                </div>
+                <p class="review-text">
+                  Achei esses mais pé no chão. Farmácia parece ser importante e você ajuda as pessoas. Logística deve ser legal pra quem é super organizada, tipo planejar o rolê da turma. Dão uma experiência boa.
+                </p>
+            </div>
+    
+        </section>
+        
+
+
+        <!-- Portfolio-->
+        <!-- Galeria de Fotos -->
+<section class="content-section bg-light" id="portfolio">
+  <div class="container px-4 px-lg-5 text-center">
+    <div class="content-section-heading">
+      <h3 class="text-secondary mb-0">Galeria</h3>
+      <h2 class="mb-5">Nossa Instituição</h2>
+    </div>
+
+    <div class="row gx-4 gx-lg-5">
+      <!-- Foto 1 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/galeria1.jpg" alt="Entrada Da Secretaria">
+      </div>
+      <!-- Foto 2 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/fotoescola4.jpeg" alt="Patio 2">
+      </div>
+      <!-- Foto 3 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/fotoescola3.jpeg" alt="Anfiteatro">
+      </div>
+      <!-- Foto 4 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/fotoescola6.jpeg" alt="Refeitório">
+      </div>
+      <!-- Foto 5 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/fotoescola16.jpeg" alt="Secretaria Interna">
+      </div>
+      <!-- Foto 6 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/fotoescola13.jpeg" alt="Quadra 1">
+      </div>
+      <!-- Foto 7 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/fotoescola7.jpeg" alt="Quadra 2">
+      </div>
+      <!-- Foto 8 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/fotoescola14.jpeg" alt="Sala 1">
+      </div>
+      <!-- Foto 9 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/fotoescola9.jpeg" alt="Laboratório De Farmácia">
+      </div>
+      <!-- Foto 10 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/fotoescola10.jpeg" alt="Laboratório De TI">
+      </div>
+      <!-- Foto 11 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/fotoescola15.jpeg" alt="Toalete">
+      </div>
+      <!-- Foto 12 -->
+      <div class="col-md-4 col-sm-6 mb-4">
+        <img class="img-fluid rounded shadow-sm gallery-img" src="img/fotoescola11.jpeg" alt="Escadaria">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal da Galeria -->
+<div id="modalGaleria" class="modal">
+  <span class="fechar">&times;</span>
+  <img class="modal-conteudo" id="imgModal">
+  <div id="legenda"></div>
+</div>
+        <!-- Map-->
+        <div class="map" id="contact">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.482261505864!2d-46.5823555!3d-23.5151509!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5f39973cdc27%3A0xd1220be6a5fa6f66!2sEscola%20Estadual%20Paulo%20Egydio%20de%20Oliveira%20Carvalho%20Senador!5e0!3m2!1spt-BR!2sbr!4v1760369213470!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <br />
+        </div>
+               <!-- Footer-->
+        <footer class="footer text-center">
+            <div class="container px-4 px-lg-5">
+                <ul class="list-inline mb-5">
+                    <li class="list-inline-item">
+                        <a class="social-link rounded-circle text-white mr-3" href="https://www.facebook.com/share/17ZjLYhnwX/?mibextid=wwXIfr"><i class="icon-social-facebook"></i></a>
+                    </li>
+                    <li class="list-inline-item">
+                        <a class="social-link rounded-circle text-white mr-3" href="https://www.instagram.com/eepauloegydio/"><i class="fa-brands fa-instagram"></i></a>
+                    </li>
+                    <li class="list-inline-item">
+                        <a class="social-link rounded-circle text-white"  href="https://wa.me/5511993854582" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </li>
+                </ul>
+                <p class="text-muted small mb-0">Stephane Oliveira Do Couto &copy; Seu Website 2025</p>
+            </div>
+        </footer>
+        <!-- Scroll to Top Button-->
+        <a class="scroll-to-top rounded" href="#page-top"><i class="fas fa-angle-up"></i></a>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+    <script>
+  // Seleciona o modal e elementos internos NOVO
+  const modal = document.getElementById("modalGaleria");
+  const modalImg = document.getElementById("imgModal");
+  const legenda = document.getElementById("legenda");
+  const fechar = document.getElementsByClassName("fechar")[0];
+
+  // Pega todas as imagens da galeria
+  const imagens = document.querySelectorAll(".gallery-img");
+
+  imagens.forEach(img => {
+    img.addEventListener("click", () => {
+      modal.style.display = "block";
+      modalImg.src = img.src;
+      legenda.innerHTML = img.alt;
+    });
+  });
+
+  // Fechar o modal
+  fechar.onclick = () => modal.style.display = "none";
+  modal.onclick = (event) => {
+    if (event.target === modal) modal.style.display = "none";
+  };
+</script>
+</body>
+</html>
